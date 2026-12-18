@@ -42,3 +42,7 @@ The optional `hads.mcp_client.call` helper invokes a tool on a trusted local MCP
 ## Local state
 
 Keep project repositories separate from the application. The default state folder is `state` at the checkout root. Set `HADS_HOME` before launching the controller and monitor to use another private directory. Back up state and project repositories separately. The source tree uses an explicit file allowlist.
+
+## License
+
+Formics is licensed under the [Apache License, Version 2.0](LICENSE).
