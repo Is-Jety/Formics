@@ -1,32 +1,22 @@
-# Only explicitly reviewed controller files belong in the public tree.
-# New projects, private integrations, tests, state and local tools stay untracked.
-/*
-!/.gitignore
-!/README.md
-!/LICENSE
-!/HADS-Codex-Setup/
-/HADS-Codex-Setup/*
-!/HADS-Codex-Setup/HADS/
-/HADS-Codex-Setup/HADS/*
-!/HADS-Codex-Setup/HADS/requirements.txt
-!/HADS-Codex-Setup/HADS/hads/
-/HADS-Codex-Setup/HADS/hads/*
-!/HADS-Codex-Setup/HADS/hads/__init__.py
-!/HADS-Codex-Setup/HADS/hads/__main__.py
-!/HADS-Codex-Setup/HADS/hads/adapters.py
-!/HADS-Codex-Setup/HADS/hads/audit.py
-!/HADS-Codex-Setup/HADS/hads/context.py
-!/HADS-Codex-Setup/HADS/hads/contracts.py
-!/HADS-Codex-Setup/HADS/hads/core_monitor.py
-!/HADS-Codex-Setup/HADS/hads/dpi.py
-!/HADS-Codex-Setup/HADS/hads/isolation.py
-!/HADS-Codex-Setup/HADS/hads/mcp_client.py
-!/HADS-Codex-Setup/HADS/hads/policy.py
-!/HADS-Codex-Setup/HADS/hads/recovery.py
-!/HADS-Codex-Setup/HADS/hads/scheduler.py
-!/HADS-Codex-Setup/HADS/hads/store.py
-!/HADS-Codex-Setup/HADS/hads/suites.py
-!/HADS-Codex-Setup/HADS/hads/telemetry.py
-!/HADS-Codex-Setup/HADS/hads/verification.py
-!/HADS-Codex-Setup/HADS/hads/workspace.py
-!/HADS-Codex-Setup/HADS/hads/worktrees.py
+# Made by the first start
+/Formics/.venv/
+/Formics/node_modules/
+/Formics/.python/
+/Formics/.uv/
+/Formics/runtime/
+__pycache__/
+*.pyc
+
+# Your own projects and records never belong here
+/Formics/state/
+/state/
+/Formics Projects/
+graphify-out/
+.env
+*.sqlite*
+*.log
+
+# Written by Claude Code, Codex and similar tools
+.claude/
+.codex/
+.mcp.json
